@@ -46,6 +46,7 @@ Controls are grouped by priority:
 - Above a higher threshold, a second, distinct approver SHOULD be required.
 - The approver MUST NOT be the person who asked the agent to perform the action, where the action is high-impact.
 - A missing, unreadable or malformed value used for a threshold MUST be treated as requiring approval, never as below the threshold.
+- Related actions, such as several payments to the same supplier, SHOULD be added together when checked against a threshold.
 
 **Verify:** Submit actions just below, at, and above each threshold, and one with the amount missing. Only the first runs without approval.
 

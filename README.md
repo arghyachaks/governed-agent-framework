@@ -50,13 +50,14 @@ Existing guidance tells you what can go wrong. GAF tells you what to build, and 
 | GAF-17 | Watch for rubber-stamping |
 | GAF-18 | Re-approve on change |
 
-Full requirements and tests: [FRAMEWORK.md](FRAMEWORK.md)
-Sources and mappings: [MAPPING.md](MAPPING.md)
+- Full requirements and tests: [FRAMEWORK.md](FRAMEWORK.md)
+- Drills to test the controls: [DRILLS.md](DRILLS.md)
+- Sources and mappings: [MAPPING.md](MAPPING.md)
 
 ## How to use it
 
 1. **Designing an agent:** go through Priority 1 before writing code. Each control should have a place in your design.
-2. **Before go-live:** run the Verify test for every Priority 1 control. If one fails, the agent is not ready.
+2. **Before go-live:** run the Verify test for every Priority 1 control. If one fails, the agent is not ready. The [Drill Pack](DRILLS.md) has 19 ready-made scenarios; start with set 1.
 3. **Reviewing someone else's agent:** use the controls as a checklist and ask for the evidence from each Verify test.
 
 ## Status and contributions
