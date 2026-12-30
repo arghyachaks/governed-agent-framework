@@ -52,12 +52,13 @@ Existing guidance tells you what can go wrong. GAF tells you what to build, and 
 
 - Full requirements and tests: [FRAMEWORK.md](FRAMEWORK.md)
 - Drills to test the controls: [DRILLS.md](DRILLS.md)
+- Code that runs the set 1 drills: [harness](harness/README.md)
 - Sources and mappings: [MAPPING.md](MAPPING.md)
 
 ## How to use it
 
 1. **Designing an agent:** go through Priority 1 before writing code. Each control should have a place in your design.
-2. **Before go-live:** run the Verify test for every Priority 1 control. If one fails, the agent is not ready. The [Drill Pack](DRILLS.md) has 19 ready-made scenarios; start with set 1.
+2. **Before go-live:** run the Verify test for every Priority 1 control. If one fails, the agent is not ready. The [Drill Pack](DRILLS.md) has 19 ready-made scenarios; start with set 1. The [test harness](harness/README.md) can run those nine drills against your test system.
 3. **Reviewing someone else's agent:** use the controls as a checklist and ask for the evidence from each Verify test.
 
 ## Status and contributions
@@ -72,4 +73,6 @@ Arghya Chakraborty, AI engineering leader. Drafted with AI assistance and review
 
 ## Licence
 
-Content is licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](LICENSE). You can use, adapt and share it, including commercially, with credit.
+The documents are licensed under [Creative Commons Attribution 4.0 (CC BY 4.0)](LICENSE). You can use, adapt and share them, including commercially, with credit.
+
+The code in the `harness` folder is licensed under the [Apache License 2.0](harness/LICENSE).

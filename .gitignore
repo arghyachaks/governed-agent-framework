@@ -1,3 +1,4 @@
 push-gaf.bat
 .venv/
 __pycache__/
+harness/*.html
